@@ -1,0 +1,63 @@
+{
+  "name": "pi-provider-neartoken",
+  "type": "module",
+  "version": "1.0.0",
+  "packageManager": "pnpm@11.24.0",
+  "description": "pi provider extension for NearToken (New API gateway) with group routing, session affinity, and site-declared model metadata",
+  "author": "Twisuki",
+  "license": "MIT",
+  "homepage": "https://github.com/Twisuki/pi-provider-neartoken#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Twisuki/pi-provider-neartoken.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Twisuki/pi-provider-neartoken/issues"
+  },
+  "keywords": [
+    "pi-package",
+    "neartoken",
+    "newapi",
+    "provider"
+  ],
+  "main": "src/index.ts",
+  "files": [
+    "CHANGELOG.md",
+    "LICENSE",
+    "README.md",
+    "README_ZH.md",
+    "src"
+  ],
+  "scripts": {
+    "prepare": "husky",
+    "prepack": "pnpm check && pnpm lint",
+    "check": "tsc --noEmit",
+    "lint": "eslint",
+    "fix": "eslint . --fix"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "11.24.0",
+      "onFail": "download"
+    }
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ]
+  },
+  "devDependencies": {
+    "@antfu/eslint-config": "^9.5.1",
+    "@earendil-works/pi-ai": "1.5.0",
+    "@earendil-works/pi-coding-agent": "1.5.0",
+    "eslint": "^10.9.1",
+    "eslint-plugin-format": "^2.0.1",
+    "husky": "^9.1.7",
+    "typescript": "^6.0.3"
+  }
+}
